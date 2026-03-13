@@ -1,0 +1,7 @@
+Ex1. 4.75/5 
+La gràcia seria que quan facis mostrar_playlist() utilitzis el mètode song.info() que havies creat anteriorment.
+
+Ex2. 4.25/5
+El combat s'hauria de fer amb un bucle (un while amb algunes condicions, i que es fés la simulació sencera)
+  
+Nota final: 9/10
